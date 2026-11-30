@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+02d0b964d2d24af2380048a29d8c5a70f341761543e196dd49655f29bf7d5751  sc_rhythm_win_lin_v1.0.0.zip
+d2a98d3f2bca7dad321ad567fc4c7d4730162e725e1b329ad62685d6ee019495  install_rhythm.ps1
